@@ -1,0 +1,70 @@
+<html>
+<head>
+     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+    <form>
+        <select id="options"></select>
+        <input type="button" id="filter" value="Filter">
+    </form>
+    <div id="result"></div>
+
+   
+    
+    <script>
+        window.onload = function ()
+        {
+            document.getElementById('filter').onclick = handleClick
+        }
+        // Make an array to hold the genre
+        var genres = [];
+        // Load in the data
+        $.get("songs.json", function(data) {
+            // For each song
+            $.each(data, function(index, song) {
+                // For each genre of the song
+                $.each(song.genre, function(index, genre) {
+                    // If it's not already in the list, add it!
+                    if (!genres.includes(genre)) {
+                        genres.push(genre);
+                    }
+                })
+            });
+
+            // Convert our array of genres into an array of options and join
+            // to make a string
+            var genre_options = genres.map(x => "<option>" + x + "</option>");
+            genre_options = genre_options.join("");
+
+            // Add it to the page!
+            document.getElementById("options").innerHTML = genre_options;
+        });
+
+        function handleClick() {
+            // Get the index of the selected state
+            var index = document.getElementById("options").selectedIndex;
+            var genre = document.getElementById("options").options[index].value;
+            $.get("songs.json", function(data) {
+            var output = ""
+            // For each song
+                $.each(data, function(index, song) {
+                    // If the genre is included
+                    if (song.genre.includes(genre)) {
+                        // Print it out!
+                        output += "<p>" + song.title + "</p>";
+                    }
+            });
+                document.getElementById("result").innerHTML = output;
+            });
+
+        }
+    </script>
+        
+    
+    
+
+</body>
+
+</html>
+

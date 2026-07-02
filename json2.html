@@ -1,0 +1,31 @@
+<html>
+<head>
+</head>
+
+<body>
+    <div id="result"></div>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    
+    <script>
+        $.get("songs.json", function(data) {
+            var output = "";
+            // loop through each song in the array
+            $.each(data, function(index, song) {
+                // Note: need the .join(", ") to display genres correctly
+                output += "<p><strong>" + song.title + " </strong><br>" 
+                         + "Artist: " + song.artist + "<br>"
+                         + "Genre: " + song.genre.join(", ") + "<br>"
+                         + "Released " + song.year + "</p>";
+            });
+            // Find the div and print the result!
+            document.getElementById("result").innerHTML = output;
+        });
+    </script>
+        
+    
+    
+
+</body>
+
+</html>
+

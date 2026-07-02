@@ -1,0 +1,50 @@
+[
+    {
+        "title": "Vienna",
+        "artist": "Billy Joel",
+        "year": 1977,
+        "genre": ["Soft Rock", "Pop Rock"]
+    },
+    {
+        "title": "The Downeaster Alexa",
+        "artist": "Billy Joel",
+        "year": 1989,
+        "genre": ["Heartland Rock", "Folk"]
+    },
+    {
+        "title": "Tiny Dancer",
+        "artist": "Elton John",
+        "year": 1971,
+        "genre": ["Soft Rock", "Pop Rock"]
+    },
+    {
+        "title": "Crocodile Rock",
+        "artist": "Elton John",
+        "year": 1973,
+        "genre": ["Pop Rock"]
+    },
+    {
+        "title": "good 4 u",
+        "artist": "Olivia Rodrigo",
+        "year": 2021,
+        "genre": ["Pop Rock"]
+    },
+    {
+        "title": "drivers license",
+        "artist": "Olivia Rodrigo",
+        "year": 2021,
+        "genre": ["Indie Pop"]
+    },
+    {
+        "title": "Love Story",
+        "artist": "Taylor Swift",
+        "year": 2008,
+        "genre": ["Country", "Pop"]
+    },
+    {
+        "title": "Mean",
+        "artist": "Taylor Swift",
+        "year": 2010,
+        "genre": ["Folk", "Country"]
+    }
+]
